@@ -23,7 +23,7 @@ It mixes theatre, music and hip-hop dance in about 50 minutes, with three aims:
 | --- | --- |
 | July 2022 | Press coverage of the preview in Fès |
 | February 2023 | Abdelghani Elothmani creates this website, in a collaboration between IncuBooster and Studio X |
-| 1 April 2023 | First Fez Startup Challenge, run by IncuBooster with OFPPT. Médias24 lists *Studio X Event* third, with this show |
+| 1 April 2023 | First Fez Startup Challenge, run by IncuBooster with OFPPT. *Studio X Event* takes third place with this show |
 
 ## Who is behind it
 

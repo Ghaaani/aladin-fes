@@ -2067,6 +2067,7 @@ select.form-control:not([size]):not([multiple]) {
 
 .sponsors .block .image-block img {
   height: 55px;
+  object-fit: contain;
 }
 
 .sponsors .block .image-block:hover {
