@@ -1,0 +1,26 @@
+# Local tooling
+.claude/
+
+# Heavy originals, kept on disk only (GitHub refuses files over 100 MB)
+images/ALADIN_FINAL_MEDIA_AdobeExpress.mp4
+images/fiche_pub2.png
+images/Photos/0[1-8].JPG
+images/Photos/Coulisses/C5.mp4
+
+# Demo files of the original HTML template, not used by the site
+images/404.png
+images/favicon.png
+images/fiche_pub.jpg
+images/footer-logo.png
+images/logo.png
+images/gallery/
+images/icon/
+images/news/
+images/background/page-title-bg - Copie.jpg
+images/speakers/featured-*
+images/speakers/service-*
+images/speakers/single-*
+images/speakers/speaker-full-*
+images/speakers/speaker-thumb-*
+images/speakers/speaker-six.jpg
+images/speakers/speaker-ticket.png
