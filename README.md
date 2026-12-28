@@ -5,6 +5,8 @@ The show was a live stage performance (*spectacle*). The website was created in 
 
 One page, in French: trailer, story, cast and crew, photo gallery, partners and press.
 
+**Made with:** HTML, CSS and JavaScript, with Bootstrap, jQuery, MixItUp, Magnific Popup, Font Awesome and Google Fonts. Hosted on GitHub Pages. No build step.
+
 ![The cast in costume](images/Photos/01_m.JPG)
 
 ## The concept
